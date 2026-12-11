@@ -1,0 +1,23 @@
+# Publica uma versão do beta. O ramo "publicar" recebe (sempre com 1 commit só) o anota-compra.apk,
+# o arquivo versao.txt (ex.: 0.0.24) e notas.txt; este fluxo cria a Release que os amigos baixam.
+name: Publicar versão
+on:
+  push:
+    branches: [publicar]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: publicar
+      - name: Criar Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          versao="$(tr -d '[:space:]' < versao.txt)"
+          printf '%s\n\nPara instalar ou atualizar, veja o guia: https://github.com/%s#readme\n' "$(cat notas.txt)" "$GITHUB_REPOSITORY" > corpo.txt
+          gh release create "v$versao" anota-compra.apk --repo "$GITHUB_REPOSITORY" \
+            --title "Anota Compra $versao" --notes-file corpo.txt --latest --target main
