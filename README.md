@@ -29,7 +29,7 @@ O que sai do celular, e só se você quiser:
 
 ## Para não perder nenhum aviso de compra
 
-Alguns celulares desligam apps em segundo plano para economizar bateria. Dentro do app há um passo a passo do seu modelo em **Compras > Ajustes > Bateria e início automático**. O caminho pode mudar um pouco conforme a versão do Android:
+Alguns celulares desligam apps em segundo plano para economizar bateria. Dentro do app há um passo a passo do seu modelo em **Ajustes > Bateria e início automático**. O caminho pode mudar um pouco conforme a versão do Android:
 
 **Xiaomi, Redmi e POCO**
 
@@ -48,7 +48,7 @@ Alguns celulares desligam apps em segundo plano para economizar bateria. Dentro 
 
 ## Atualizações
 
-O app avisa quando sai versão nova. Baixe e instale por cima: **não desinstale**, porque desinstalar apaga as compras guardadas no celular. Antes de atualizar, vale fazer um backup (Compras > Backup > Fazer backup agora).
+O app avisa quando sai versão nova. Baixe e instale por cima: **não desinstale**, porque desinstalar apaga as compras guardadas no celular. Antes de atualizar, vale fazer um backup (Ajustes > Fazer backup agora).
 
 ## Problemas ou sugestões
 
