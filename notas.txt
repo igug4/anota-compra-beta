@@ -1,0 +1,1 @@
+Novo: o app se atualiza por dentro. No aviso de versão nova, toque em Atualizar agora; na primeira vez, libere Permitir desta fonte. Novo também: Ajustes > Seu banco > Ajudar a incluir meu banco, para mandar exemplos de um banco que o app ainda não lê (com valores e números trocados).
