@@ -4,6 +4,8 @@ App Android que anota cada compra do cartão na hora em que ela acontece e depoi
 
 **[Baixar o Anota Compra (última versão)](https://github.com/igug4/anota-compra-beta/releases/latest/download/anota-compra.apk)**
 
+**[Ver o guia com imagens, passo a passo](https://claude.ai/artifact/9wHiSTB1htUv3bMUNRFS83)**
+
 - Precisa de Android 10 ou mais novo.
 - É grátis e está em teste entre amigos. Pode ter erros: confira sempre os valores no app do banco e na fatura oficial.
 - Bancos que o app já entende: **Itaú** (app do banco), **Amazon/Bradescard** (SMS), **Mercado Pago** e qualquer cartão pago por aproximação com a **Carteira do Google**.
