@@ -6,7 +6,7 @@ App Android que anota cada compra do cartão na hora em que ela acontece e depoi
 
 **[Ver o guia com imagens, passo a passo](https://claude.ai/artifact/9wHiSTB1htUv3bMUNRFS83)**
 
-- Precisa de Android 10 ou mais novo.
+- Precisa de Android 10 ou mais novo. Para maiores de 18 anos.
 - É grátis e está em teste entre amigos. Pode ter erros: confira sempre os valores no app do banco e na fatura oficial.
 - Bancos que o app já entende: **Itaú** (app do banco), **Amazon/Bradescard** (SMS), **Mercado Pago** e qualquer cartão pago por aproximação com a **Carteira do Google**.
 
